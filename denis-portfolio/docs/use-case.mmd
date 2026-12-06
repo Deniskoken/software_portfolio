@@ -1,0 +1,7 @@
+flowchart LR
+  V[Visitor] --> UC1((Browse portfolio))
+  V --> UC2((Switch language EN/RU/KZ))
+  V --> UC3((Review projects and role))
+  V --> UC4((Open GitHub / LinkedIn))
+  V --> UC5((Contact by email))
+  UC2 --> LS[(Browser localStorage: locale preference)]

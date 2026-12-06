@@ -1,0 +1,13 @@
+flowchart TB
+  subgraph Browser[Visitor browser]
+    HTML[index.html\nSemantic sections & content]
+    CSS[styles.css\nResponsive visual system]
+    JS[script.js\nLocale dictionary + nav behavior]
+    IMG[assets/denis.webp\nUser-supplied portrait]
+    LS[(localStorage\nLocale only)]
+    HTML --- CSS
+    HTML --- JS
+    HTML --- IMG
+    JS <--> LS
+  end
+  Host[InfinityFree static hosting\nHTTPS] --> Browser
